@@ -11,7 +11,6 @@ public:
                 b=abs(nums[i]);
             }
         }
-        cout<<a<<b;
         return (long long)a*b*100000;
 
 
